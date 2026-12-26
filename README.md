@@ -1,65 +1,69 @@
 # Terva Technologies — Corporate Website
 
-A responsive, editorial-style corporate website for Terva Technologies.
+A responsive, company-first website for Terva Technologies.
 
 ## Preview locally
 
 Open `index.html` in a browser, or serve the repository root with any static web server.
 
-## Deploy
+## Deploy on Vercel
 
-This is a static HTML/CSS/JavaScript site. Import the repository into Vercel with:
+Import the GitHub repository and use:
 - Root directory: repository root
 - Framework preset: Other
 - Build command: none
 - Output directory: `.`
 
-The site entry point is `index.html`.
+The site entry point is `index.html`. Git-connected Vercel deployments build automatically when commits are pushed to the production branch.
 
 ## Brand assets
 
-- `assets/terva-logo.svg` — complete official Terva logo, vector-traced from the supplied master artwork.
-- `assets/terva-symbol.svg` — standalone brand emblem used in the navigation and favicon.
+- `assets/terva-logo.svg` — complete Terva corporate logo.
+- `assets/terva-symbol.svg` — standalone emblem used for navigation and favicon.
 
-The SVG assets preserve the supplied mark's original cobalt, orange and navy colours.
+## Website positioning
 
-## Website content
-
-The homepage is intentionally company-first. It explains:
+The website explains:
 - What Terva Technologies is
 - Its AI-first technology positioning
-- How the company approaches a problem from discovery through improvement
-- Its broad technology disciplines
-- Its engineering and responsibility principles
-- Its mission, commitment and long-term vision
+- How the company approaches a challenge from understanding through improvement
+- Its technology disciplines
+- Its operating philosophy, mission and long-term vision
 
-It does not list or imply that planned product concepts are currently available.
+The website is intentionally company-first and does not include a product catalogue.
 
-## Interactions and accessibility
+## Contact details
 
+- Email: `tervatechnologies@gmail.com`
+- Phone: `+91 99527 28544`
+
+Confirm these contact details remain current before publishing any external marketing.
+
+## Design and interactions
+
+- Cobalt, orange and deep navy brand palette
+- Larger, more readable type and improved section spacing
 - Responsive desktop, tablet and mobile layouts
-- Sticky navigation and reading-progress indicator
-- Mobile navigation menu
-- Scroll-triggered reveal transitions
-- Active section navigation states
+- Subtle 3D perspective treatment on the official logo
+- Sticky navigation, mobile menu and reading-progress indicator
+- Scroll-triggered section reveals
 - Reduced-motion support
-- Keyboard focus states and semantic section structure
+- Semantic page sections and visible keyboard focus styles
 
 ## Brand colours
 
-The logo artwork is the source of truth for the primary colours:
 - Cobalt: `#0030E8`
 - Orange: `#F86000`
 - Deep navy: `#001028`
-
-Purple is reserved as an optional supporting accent and is not used as a primary logo colour.
+- Optional purple accent: `#7028D8`
+- Background: `#FAFAF8`
 
 ## Production checklist
 
-- Confirm that `hello@terva.tech` is the correct public contact address before launch; replace it in `index.html` if needed.
+- Confirm the official contact email and phone before launch.
 - Connect the final production domain.
 - Add verified privacy and legal pages before collecting personal information.
-- Review company copy and business details before public launch.
-- Test the live deployment on current desktop and mobile browsers.
+- Review the business description and registered details before public launch.
+- Test the live deployment on desktop and mobile browsers.
 
 No unverified customer logos, performance metrics, certifications, global-office claims or product availability claims are included.
