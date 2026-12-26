@@ -4,152 +4,370 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fafaf8">
-  <meta name="description" content="Terva Technologies builds intelligent, secure and useful technology through thoughtful engineering, responsible innovation and long-term thinking.">
+  <meta name="description" content="Terva Technologies is an AI-first technology company building intelligent, secure and useful technology through engineering excellence and responsible innovation.">
   <meta property="og:title" content="Terva Technologies — Technology with Purpose">
-  <meta property="og:description" content="Building intelligent technology that moves people and organisations forward.">
+  <meta property="og:description" content="Intelligence, engineered with purpose. An independent technology company building for real-world progress.">
   <meta property="og:type" content="website">
-  <title>Terva Technologies — Technology with Purpose</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/terva-symbol.svg">
+  <title>Terva Technologies — Intelligence, engineered with purpose</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--blue:#1247e8;--orange:#f26a3d;--navy:#101828;--purple:#7028d8;--ink:#121722;--muted:#687180;--paper:#fafaf8;--line:#e7e8eb;--soft:#f1f4ff;--white:#fff;--max:1240px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 64px));margin-inline:auto}.site-header{height:82px;display:flex;align-items:center;background:rgba(250,250,248,.93);border-bottom:1px solid rgba(16,24,40,.08);position:sticky;top:0;z-index:20;backdrop-filter:blur(14px)}.nav{display:flex;align-items:center;justify-content:space-between;gap:26px}.brand{display:flex;align-items:center;gap:12px;min-width:210px}.brand svg{width:42px;height:42px;flex:none}.brand-name{font:800 19px/1 "Manrope",sans-serif;letter-spacing:-.8px}.brand-sub{font-size:9px;font-weight:700;letter-spacing:3.2px;margin-top:5px;color:#475166}.nav-links{display:flex;align-items:center;gap:32px;color:#3c4451;font-size:13px;font-weight:600}.nav-links a{transition:color .2s}.nav-links a:hover{color:var(--blue)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;border-radius:3px;padding:14px 19px;background:var(--blue);color:#fff;font-size:13px;font-weight:700;transition:transform .2s,background .2s}.nav-cta:hover,.btn:hover{background:#0b39c7;transform:translateY(-2px)}.mobile-toggle{display:none;border:1px solid var(--line);background:white;padding:10px;border-radius:3px;color:var(--navy)}
-    .hero{min-height:690px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:50px;padding:84px 0 92px;overflow:hidden}.eyebrow{display:flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:2.4px;font-size:10px;font-weight:800;color:var(--blue)}.eyebrow:before{content:"";width:28px;height:2px;background:var(--orange)}h1,h2,h3,p{margin-top:0}h1{font:600 clamp(46px,5.3vw,76px)/1.06 "Manrope",sans-serif;letter-spacing:-4.6px;margin:27px 0 25px;max-width:700px}h1 span{color:var(--blue)}.hero-copy{max-width:560px;color:#5d6674;font-size:17px;line-height:1.8;margin-bottom:32px}.hero-actions{display:flex;align-items:center;gap:25px;flex-wrap:wrap}.text-link{font-size:13px;font-weight:700;color:var(--navy);display:inline-flex;gap:10px;align-items:center}.text-link span{color:var(--orange);font-size:18px}.hero-note{margin-top:48px;border-top:1px solid var(--line);padding-top:17px;display:flex;gap:28px;color:#737b86;font-size:10px;letter-spacing:1.4px;text-transform:uppercase}.hero-art{height:470px;position:relative;display:flex;align-items:center;justify-content:center}.hero-art:before{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(18,71,232,.12);border-radius:50%;right:0;top:20px}.hero-art:after{content:"";position:absolute;width:340px;height:340px;border:1px solid rgba(242,106,61,.18);border-radius:50%;right:50px;top:70px}.monogram{position:relative;z-index:2;width:min(430px,90%);height:auto;filter:drop-shadow(0 24px 30px rgba(16,24,40,.08))}.art-label{position:absolute;z-index:3;bottom:15px;right:10px;border:1px solid var(--line);background:rgba(255,255,255,.86);padding:13px 16px;font-size:10px;font-weight:700;letter-spacing:1.8px;color:#626c7b}
-    .ticker{background:var(--navy);color:#fff;padding:23px 0}.ticker-inner{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap}.ticker span{font:700 11px "Manrope",sans-serif;letter-spacing:2px;text-transform:uppercase;color:#e6eaf2}.ticker b{color:var(--orange);font-size:16px}
-    section{padding:112px 0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:54px}.section-index{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:2px}.section-title{font:600 clamp(34px,4vw,54px)/1.13 "Manrope",sans-serif;letter-spacing:-2.4px;margin:18px 0 0;max-width:720px}.section-intro{max-width:390px;color:var(--muted);line-height:1.8;font-size:14px;margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:start}.about-statement{font:600 clamp(28px,3vw,40px)/1.3 "Manrope",sans-serif;letter-spacing:-1.6px}.about-statement em{font-style:normal;color:var(--blue)}.about-body{color:var(--muted);font-size:15px;line-height:1.95}.about-body p{margin-bottom:20px}.manifesto{background:#eef2ff;padding:30px 32px;margin-top:30px;border-left:3px solid var(--orange);font:600 19px/1.55 "Manrope",sans-serif;letter-spacing:-.4px;color:var(--navy)}
-    .approach{background:var(--navy);color:#fff}.approach .section-index{color:#91aaff}.approach .section-title{color:#fff}.approach .section-intro{color:#aeb8c8}.approach-list{border-top:1px solid #344054}.approach-row{display:grid;grid-template-columns:80px 1fr 1.05fr 30px;gap:28px;align-items:center;padding:27px 0;border-bottom:1px solid #344054}.approach-num{font:600 13px "Manrope";color:var(--orange)}.approach-row h3{font:600 23px "Manrope";letter-spacing:-.8px;margin:0}.approach-row p{font-size:13px;line-height:1.75;color:#aeb8c8;margin:0;max-width:470px}.approach-arrow{font-size:20px;color:#8ea8ff}
-    .capabilities{background:#fff}.cap-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.cap{min-height:220px;padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .2s}.cap:hover{background:#f7f8fc}.cap .num{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:1.5px}.cap h3{font:700 21px "Manrope";letter-spacing:-.7px;margin:30px 0 12px}.cap p{font-size:13px;line-height:1.75;color:var(--muted);margin:0;max-width:290px}.cap .accent{height:3px;width:34px;background:var(--orange);margin-top:22px}
-    .principles{background:var(--paper)}.principle-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.principle{padding:28px 24px 30px 0}.principle+.principle{padding-left:24px;border-left:1px solid var(--line)}.principle-mark{width:35px;height:35px;border:1px solid rgba(18,71,232,.3);display:grid;place-items:center;color:var(--blue);font:700 12px "Manrope"}.principle h3{font:700 17px "Manrope";margin:23px 0 10px}.principle p{color:var(--muted);font-size:12px;line-height:1.8;margin:0}
-    .vision{background:#1247e8;color:#fff;position:relative;overflow:hidden}.vision:after{content:"T";font:800 620px/.8 "Manrope";position:absolute;right:4%;bottom:-170px;color:rgba(255,255,255,.055);pointer-events:none}.vision-inner{position:relative;z-index:1;max-width:850px}.vision .section-index{color:#ffd4c5}.vision h2{font:600 clamp(42px,6vw,76px)/1.08 "Manrope";letter-spacing:-4px;margin:25px 0}.vision p{font-size:16px;line-height:1.9;color:#e0e8ff;max-width:620px}.vision-line{margin-top:46px;border-top:1px solid rgba(255,255,255,.3);padding-top:18px;display:flex;justify-content:space-between;gap:20px;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#dce5ff}
-    .contact{background:#fff}.contact-panel{background:#f5f6fa;padding:56px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:40px}.contact-panel h2{font:600 clamp(34px,4vw,52px)/1.12 "Manrope";letter-spacing:-2px;margin:15px 0}.contact-panel p{color:var(--muted);font-size:14px;line-height:1.8;margin:0;max-width:560px}
-    footer{background:#0c1424;color:#fff;padding:55px 0 26px}.footer-main{display:flex;justify-content:space-between;gap:50px;padding-bottom:55px}.footer-brand{max-width:360px}.footer-brand .brand-name{color:#fff}.footer-brand .brand-sub{color:#9ba7b9}.footer-brand p{margin-top:22px;color:#a8b2c1;font-size:13px;line-height:1.8}.footer-cols{display:flex;gap:75px}.footer-col h4{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#8d9bb0;margin:0 0 19px}.footer-col a{display:block;font-size:13px;color:#e4e9f1;margin:0 0 13px}.footer-col a:hover{color:#fff}.footer-bottom{border-top:1px solid #283449;padding-top:20px;display:flex;justify-content:space-between;gap:20px;color:#8d9bb0;font-size:11px}
-    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
-    @media(max-width:900px){.wrap{width:min(100% - 40px,var(--max))}.nav-links{gap:17px}.hero{gap:22px;min-height:620px}.hero-art:before{width:350px;height:350px}.hero-art:after{width:270px;height:270px}.cap-grid{grid-template-columns:repeat(2,1fr)}.principle-grid{grid-template-columns:repeat(2,1fr)}.principle:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line)}.principle:nth-child(4){border-top:1px solid var(--line)}}
-    @media(max-width:680px){.site-header{height:72px}.wrap{width:calc(100% - 38px)}.brand{min-width:0}.brand svg{width:36px;height:36px}.brand-name{font-size:17px}.nav-links{display:none;position:absolute;left:0;right:0;top:72px;background:var(--paper);padding:22px 24px 26px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:21px}.nav-links.open{display:flex}.nav-cta{display:none}.mobile-toggle{display:block}.hero{grid-template-columns:1fr;padding:68px 0 55px;min-height:0;gap:10px}.hero-art{height:310px}.hero-art:before{width:280px;height:280px;right:calc(50% - 140px);top:10px}.hero-art:after{width:220px;height:220px;right:calc(50% - 110px);top:40px}.monogram{width:250px}.art-label{right:0;bottom:0}.hero-note{margin-top:34px;gap:15px;font-size:8px}.ticker-inner{justify-content:flex-start}.ticker span{font-size:9px}section{padding:76px 0}.section-top{display:block;margin-bottom:35px}.section-intro{margin-top:22px}.about-grid{grid-template-columns:1fr;gap:25px}.manifesto{padding:22px;font-size:17px}.approach-row{grid-template-columns:35px 1fr 22px;gap:13px;padding:23px 0}.approach-row h3{font-size:18px}.approach-row p{grid-column:2;grid-row:2}.approach-arrow{grid-column:3;grid-row:1}.cap-grid{grid-template-columns:1fr}.cap{min-height:185px}.cap h3{margin-top:23px}.principle-grid{grid-template-columns:1fr}.principle,.principle+.principle,.principle:nth-child(3),.principle:nth-child(4){padding:24px 0;border-left:0;border-top:1px solid var(--line)}.principle:first-child{border-top:0}.vision:after{font-size:420px;right:-8%;bottom:-100px}.vision h2{letter-spacing:-2px}.vision-line{flex-direction:column}.contact-panel{grid-template-columns:1fr;padding:32px 24px}.contact-panel .btn{justify-self:start}.footer-main{flex-direction:column}.footer-cols{gap:45px;flex-wrap:wrap}.footer-bottom{flex-direction:column}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+    :root{--blue:#0030E8;--orange:#F86000;--navy:#001028;--purple:#7028D8;--ink:#111827;--muted:#657083;--paper:#FAFAF8;--white:#fff;--line:#E6E8ED;--soft:#F1F4FF;--max:1240px;--ease:cubic-bezier(.22,.8,.22,1)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:98px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    body.menu-open{overflow:hidden}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    img{max-width:100%;display:block}
+    .wrap{width:min(var(--max),calc(100% - 72px));margin-inline:auto}
+    .progress{position:fixed;z-index:60;top:0;left:0;height:3px;width:0;background:var(--orange);transform-origin:left}
+    .header{position:sticky;z-index:50;top:0;background:rgba(255,255,255,.94);border-bottom:1px solid rgba(0,16,40,.07);backdrop-filter:blur(18px);transition:box-shadow .3s}
+    .header.scrolled{box-shadow:0 8px 26px rgba(0,16,40,.045)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:26px}
+    .brand{display:flex;align-items:center;gap:10px;min-width:218px}
+    .brand img{width:43px;height:43px;object-fit:contain}
+    .brand-lockup{display:flex;flex-direction:column;gap:3px}
+    .brand-name{font:800 18px/1 "Manrope",sans-serif;letter-spacing:-.7px;color:var(--navy)}
+    .brand-descriptor{font-size:8px;line-height:1.2;font-weight:700;letter-spacing:2.8px;color:#5e6878}
+    .nav-links{display:flex;align-items:center;gap:29px;color:#3d4654;font-size:12px;font-weight:600}
+    .nav-links a{position:relative;padding:8px 0;transition:color .2s}
+    .nav-links a:after{content:"";position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--orange);transition:width .25s var(--ease)}
+    .nav-links a:hover,.nav-links a.active{color:var(--blue)}
+    .nav-links a:hover:after,.nav-links a.active:after{width:100%}
+    .button{display:inline-flex;justify-content:center;align-items:center;gap:14px;min-height:48px;padding:0 21px;border:1px solid var(--blue);background:var(--blue);color:#fff;font-size:12px;font-weight:700;letter-spacing:.1px;transition:transform .25s var(--ease),background .25s,border-color .25s}
+    .button:hover{transform:translateY(-2px);background:#0026b8;border-color:#0026b8}
+    .button .arrow{font-size:17px;line-height:0}
+    .button-quiet{background:transparent;color:var(--navy);border-color:#d3d8e1}
+    .button-quiet:hover{background:#fff;color:var(--blue);border-color:var(--blue)}
+    .menu-toggle{display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:20px}
+    .hero{background:#fff;overflow:hidden}
+    .hero-grid{min-height:680px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:52px;padding-top:70px;padding-bottom:76px}
+    .eyebrow{display:flex;align-items:center;gap:11px;color:var(--blue);font-size:10px;font-weight:800;letter-spacing:2.2px;text-transform:uppercase}
+    .eyebrow:before{content:"";width:28px;height:2px;background:var(--orange)}
+    h1,h2,h3,p{margin-top:0}
+    h1{max-width:760px;margin:27px 0 24px;font:600 clamp(47px,5.6vw,78px)/1.045 "Manrope",sans-serif;letter-spacing:-4.8px;color:var(--navy)}
+    h1 .accent{color:var(--blue)}
+    .hero-copy{max-width:590px;margin:0 0 31px;color:#5d6878;font-size:16px;line-height:1.85}
+    .hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+    .hero-proof{display:flex;align-items:center;gap:18px;margin-top:54px;padding-top:18px;border-top:1px solid var(--line);color:#687386;font-size:9px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase}
+    .hero-proof span{display:inline-flex;align-items:center;gap:7px}
+    .hero-proof i{width:5px;height:5px;border-radius:50%;background:var(--orange)}
+    .hero-visual{min-height:490px;position:relative;display:grid;place-items:center}
+    .hero-visual:before{content:"";position:absolute;width:min(440px,100%);aspect-ratio:1;border:1px solid #e4eaff;border-radius:50%;transform:translate(4%,0)}
+    .hero-visual:after{content:"";position:absolute;width:min(350px,78%);aspect-ratio:1;border:1px solid #f8e5dc;border-radius:50%;transform:translate(4%,0)}
+    .hero-logo{width:min(430px,91%);position:relative;z-index:2;animation:logo-enter 1.1s var(--ease) both;filter:drop-shadow(0 18px 22px rgba(0,16,40,.055))}
+    .visual-caption{position:absolute;z-index:3;bottom:18px;right:1%;padding:10px 13px;background:#fff;border:1px solid var(--line);color:#667085;font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+    .hero-copy>*{animation:rise-in .8s var(--ease) both}
+    .hero-copy .eyebrow{animation-delay:.04s}
+    .hero-copy h1{animation-delay:.13s}
+    .hero-copy .hero-copy-text{animation-delay:.22s}
+    .hero-copy .hero-actions{animation-delay:.31s}
+    .hero-copy .hero-proof{animation-delay:.4s}
+    @keyframes rise-in{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes logo-enter{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+    .ticker{background:var(--navy);color:#fff}
+    .ticker-inner{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .ticker span{font:700 10px "Manrope",sans-serif;letter-spacing:1.9px;text-transform:uppercase;color:#e8edf7}
+    .ticker b{color:var(--orange);font-size:15px;padding-left:13px}
+    section{padding:112px 0}
+    .section-head{display:grid;grid-template-columns:1fr .72fr;align-items:end;gap:60px;margin-bottom:58px}
+    .section-no{color:var(--blue);font-size:10px;font-weight:800;letter-spacing:2.2px;text-transform:uppercase}
+    .section-title{max-width:760px;margin:17px 0 0;color:var(--navy);font:600 clamp(35px,4.2vw,57px)/1.12 "Manrope",sans-serif;letter-spacing:-2.8px}
+    .section-intro{max-width:435px;margin:0;color:var(--muted);font-size:14px;line-height:1.9}
+    .company{background:var(--paper)}
+    .company-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:88px;align-items:start}
+    .company-statement{font:600 clamp(27px,3vw,41px)/1.34 "Manrope",sans-serif;letter-spacing:-1.7px;color:var(--navy)}
+    .company-statement span{color:var(--blue)}
+    .company-body{color:#5f6b7b;font-size:14px;line-height:1.95}
+    .company-body p{margin-bottom:18px}
+    .company-note{margin-top:29px;padding:23px 25px;background:#fff;border-left:3px solid var(--orange);font:600 18px/1.55 "Manrope",sans-serif;letter-spacing:-.4px;color:var(--navy)}
+    .method{background:#fff}
+    .method .section-title{max-width:620px}
+    .method .section-intro{max-width:390px}
+    .method-list{border-top:1px solid var(--line)}
+    .method-row{display:grid;grid-template-columns:76px 1.05fr 1.35fr 30px;align-items:center;gap:26px;padding:27px 0;border-bottom:1px solid var(--line);transition:padding .25s var(--ease)}
+    .method-row:hover{padding-left:10px}
+    .method-index{color:var(--orange);font:700 12px "Manrope";letter-spacing:1px}
+    .method-row h3{margin:0;color:var(--navy);font:700 22px "Manrope";letter-spacing:-.8px}
+    .method-row p{max-width:490px;margin:0;color:var(--muted);font-size:13px;line-height:1.8}
+    .method-arrow{color:var(--blue);font-size:20px}
+    .capabilities{background:#F3F5FA}
+    .cap-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #dfe3eb;border-left:1px solid #dfe3eb}
+    .capability{min-height:230px;padding:30px 29px 27px;border-right:1px solid #dfe3eb;border-bottom:1px solid #dfe3eb;background:transparent;transition:background .25s}
+    .capability:hover{background:#fff}
+    .cap-number{color:var(--blue);font-size:10px;font-weight:800;letter-spacing:1.6px}
+    .capability h3{margin:31px 0 12px;color:var(--navy);font:700 20px "Manrope";letter-spacing:-.6px}
+    .capability p{max-width:315px;margin:0;color:var(--muted);font-size:13px;line-height:1.8}
+    .cap-line{width:31px;height:3px;margin-top:23px;background:var(--orange);transition:width .25s var(--ease)}
+    .capability:hover .cap-line{width:57px}
+    .principles{background:#fff}
+    .principle-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .principle{padding:30px 24px 31px 0}
+    .principle+.principle{padding-left:24px;border-left:1px solid var(--line)}
+    .principle-mark{width:35px;height:35px;display:grid;place-items:center;border:1px solid #d9e2ff;color:var(--blue);font:700 11px "Manrope"}
+    .principle h3{margin:23px 0 11px;color:var(--navy);font:700 17px "Manrope"}
+    .principle p{margin:0;color:var(--muted);font-size:12px;line-height:1.85}
+    .mission{background:var(--navy);color:#fff}
+    .mission-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px}
+    .mission .section-no{color:#9db3ff}
+    .mission-title{max-width:420px;margin:17px 0 0;color:#fff;font:600 clamp(36px,4vw,54px)/1.12 "Manrope";letter-spacing:-2.7px}
+    .mission-content{display:grid;grid-template-columns:1fr 1fr;gap:38px}
+    .mission-block{padding-top:18px;border-top:2px solid var(--orange)}
+    .mission-block:nth-child(2){border-color:var(--blue)}
+    .mission-block h3{margin:0 0 18px;color:#fff;font:700 12px "Manrope";letter-spacing:1.8px;text-transform:uppercase}
+    .mission-block p{margin:0;color:#c3ccda;font-size:14px;line-height:1.95}
+    .vision{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+    .vision:after{content:"T";position:absolute;right:3%;bottom:-190px;color:rgba(255,255,255,.055);font:800 610px/.8 "Manrope";pointer-events:none}
+    .vision-inner{position:relative;z-index:1;max-width:900px}
+    .vision .section-no{color:#ffd3bf}
+    .vision h2{max-width:890px;margin:24px 0 25px;color:#fff;font:600 clamp(42px,6vw,76px)/1.06 "Manrope";letter-spacing:-4px}
+    .vision p{max-width:690px;margin:0 0 17px;color:#e3eaff;font-size:15px;line-height:1.95}
+    .vision-signoff{display:flex;justify-content:space-between;gap:20px;margin-top:45px;padding-top:18px;border-top:1px solid rgba(255,255,255,.3);color:#e4ebff;font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+    .contact{background:var(--paper)}
+    .contact-panel{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;padding:55px 58px;background:#fff;border:1px solid var(--line)}
+    .contact-panel h2{max-width:700px;margin:16px 0 13px;color:var(--navy);font:600 clamp(34px,4vw,51px)/1.13 "Manrope";letter-spacing:-2.3px}
+    .contact-panel p{max-width:590px;margin:0;color:var(--muted);font-size:14px;line-height:1.8}
+    .footer{background:var(--navy);color:#fff;padding:54px 0 24px}
+    .footer-top{display:flex;justify-content:space-between;gap:60px;padding-bottom:48px}
+    .footer-brand{max-width:360px}
+    .footer-brand .brand-name{color:#fff}
+    .footer-brand .brand-descriptor{color:#aab4c5}
+    .footer-brand p{margin:20px 0 0;color:#aeb8c8;font-size:12px;line-height:1.9}
+    .footer-links{display:flex;gap:70px}
+    .footer-col h4{margin:0 0 17px;color:#97a5ba;font-size:9px;letter-spacing:2px;text-transform:uppercase}
+    .footer-col a{display:block;margin:0 0 13px;color:#e0e6ef;font-size:12px;transition:color .2s}
+    .footer-col a:hover{color:#fff}
+    .footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:20px;border-top:1px solid #29364b;color:#8e9cb1;font-size:10px}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+    .reveal.in-view{opacity:1;transform:translateY(0)}
+    .delay-1{transition-delay:.08s}.delay-2{transition-delay:.16s}.delay-3{transition-delay:.24s}
+    :focus-visible{outline:3px solid rgba(0,48,232,.35);outline-offset:3px}
+    @media(max-width:980px){.wrap{width:min(var(--max),calc(100% - 48px))}.nav-links{gap:17px}.brand{min-width:190px}.hero-grid{gap:25px;min-height:620px}.hero-visual{min-height:420px}.section-head{gap:32px}.company-grid{gap:52px}.mission-grid{gap:55px}.footer-links{gap:42px}}
+    @media(max-width:720px){html{scroll-padding-top:80px}.wrap{width:calc(100% - 38px)}.nav{height:72px}.brand{min-width:0}.brand img{width:38px;height:38px}.brand-name{font-size:16px}.brand-descriptor{font-size:7px;letter-spacing:2.3px}.nav-links{display:none;position:fixed;top:72px;left:0;right:0;bottom:0;padding:28px 23px;background:var(--paper);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:17px 0;border-bottom:1px solid var(--line);font:600 20px "Manrope"}.nav-links a:after{display:none}.nav-cta{display:none}.menu-toggle{display:grid;place-items:center}.hero-grid{grid-template-columns:1fr;min-height:0;padding-top:67px;padding-bottom:48px;gap:20px}.hero-copy{max-width:100%}h1{font-size:clamp(44px,12vw,64px);letter-spacing:-3.2px;margin:23px 0 20px}.hero-copy{font-size:15px}.hero-visual{min-height:340px;margin-top:10px}.hero-visual:before{width:300px;transform:none}.hero-visual:after{width:240px;transform:none}.hero-logo{width:min(330px,83%)}.visual-caption{bottom:0;right:0}.hero-proof{margin-top:35px;gap:13px;flex-wrap:wrap;font-size:8px}.ticker-inner{justify-content:flex-start;padding:18px 0}.ticker span{font-size:8px;letter-spacing:1.3px}section{padding:78px 0}.section-head{grid-template-columns:1fr;gap:18px;margin-bottom:35px}.section-title{font-size:clamp(34px,9vw,48px);letter-spacing:-1.9px}.section-intro{font-size:13px}.company-grid{grid-template-columns:1fr;gap:22px}.company-statement{font-size:30px}.company-note{font-size:16px;padding:20px}.method-row{grid-template-columns:38px 1fr 22px;gap:12px;padding:22px 0}.method-row h3{font-size:18px}.method-row p{grid-column:2;grid-row:2;font-size:12px}.method-arrow{grid-column:3;grid-row:1}.cap-grid{grid-template-columns:1fr}.capability{min-height:185px;padding:24px}.capability h3{margin-top:22px}.principle-grid{grid-template-columns:1fr}.principle,.principle+.principle{padding:24px 0;border-left:0;border-top:1px solid var(--line)}.principle:first-child{border-top:0}.mission-grid{grid-template-columns:1fr;gap:34px}.mission-title{font-size:40px}.mission-content{gap:20px}.mission-block p{font-size:12px}.vision h2{font-size:clamp(42px,11vw,60px);letter-spacing:-2.5px}.vision:after{font-size:390px;right:-12%;bottom:-110px}.vision-signoff{flex-direction:column;gap:12px}.contact-panel{grid-template-columns:1fr;padding:31px 23px;gap:25px}.contact-panel h2{font-size:36px;letter-spacing:-1.5px}.contact-panel .button{justify-self:start}.footer-top{flex-direction:column;gap:38px}.footer-links{gap:45px;flex-wrap:wrap}.footer-bottom{flex-direction:column;gap:9px}}
+    @media(max-width:390px){.mission-content{grid-template-columns:1fr}.hero-proof{gap:9px}.hero-proof span{font-size:7px}.footer-links{gap:30px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap nav">
-    <a class="brand" href="#home" aria-label="Terva Technologies home">
-      <svg viewBox="0 0 100 100" role="img" aria-label="Terva symbol"><path fill="#1247e8" d="M7 33 24 9Q28 4 38 4h55L68 28q-5 5-14 5H7Z"/><path fill="#f26a3d" d="M62 33 82 9q4-5 12-5h6L80 28q-5 5-13 5h-5Z"/><path fill="#101828" d="M45 37 64 37v31q0 9-8 14L17 99V62q0-10 8-16Z"/></svg>
-      <span><span class="brand-name">TERVA</span><span class="brand-sub">TECHNOLOGIES</span></span>
-    </a>
-    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-      <a href="#company">Company</a><a href="#approach">How We Work</a><a href="#capabilities">Capabilities</a><a href="#principles">Our Philosophy</a><a href="#vision">Vision</a>
-    </nav>
-    <a class="nav-cta" href="#contact">Contact Terva <span>↗</span></a>
-    <button class="mobile-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-  </div>
-</header>
-<main id="home">
-  <section class="hero wrap">
-    <div class="hero-content">
-      <div class="eyebrow">Independent technology company · India</div>
-      <h1>Building technology for a <span>more capable</span> world.</h1>
-      <p class="hero-copy">We bring together intelligence, engineering and thoughtful design to create technology that solves meaningful problems and moves people and organisations forward.</p>
-      <div class="hero-actions"><a class="btn" href="#company">Discover Terva <span>↗</span></a><a class="text-link" href="#approach">How we work <span>→</span></a></div>
-      <div class="hero-note"><span>Intelligence</span><span>Engineering</span><span>Responsibility</span></div>
+  <div class="progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="header" id="siteHeader">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Terva Technologies home">
+        <img src="/assets/terva-symbol.svg" alt="">
+        <span class="brand-lockup"><span class="brand-name">TERVA</span><span class="brand-descriptor">TECHNOLOGIES</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#company">Company</a>
+        <a href="#approach">How we work</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#principles">Principles</a>
+        <a href="#vision">Vision</a>
+      </nav>
+      <a class="button nav-cta" href="#contact">Start a conversation <span class="arrow">↗</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
     </div>
-    <div class="hero-art" aria-label="Terva brand mark">
-      <svg class="monogram" viewBox="0 0 100 100" role="img" aria-label="Terva abstract T symbol">
-        <path fill="#1247e8" d="M7 33 24 9Q28 4 38 4h55L68 28q-5 5-14 5H7Z"/>
-        <path fill="#f26a3d" d="M62 33 82 9q4-5 12-5h6L80 28q-5 5-13 5h-5Z"/>
-        <path fill="#101828" d="M45 37 64 37v31q0 9-8 14L17 99V62q0-10 8-16Z"/>
-      </svg>
-      <div class="art-label">TERVA / TECHNOLOGY WITH PURPOSE</div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">An independent technology company</div>
+          <h1>Intelligence, engineered for <span class="accent">real-world progress.</span></h1>
+          <p class="hero-copy-text hero-copy">Terva Technologies is an AI-first technology company bringing together applied intelligence, software engineering and security to create technology that is useful, dependable and designed around people.</p>
+          <div class="hero-actions">
+            <a class="button" href="#company">Discover Terva <span class="arrow">↗</span></a>
+            <a class="text-link" href="#approach">How we work <span class="arrow">→</span></a>
+          </div>
+          <div class="hero-proof"><span><i></i> Purpose-led</span><span><i></i> Security-minded</span><span><i></i> Built for the long term</span></div>
+        </div>
+        <div class="hero-visual" aria-label="Official Terva Technologies logo">
+          <img class="hero-logo" src="/assets/terva-logo.svg" alt="Terva Technologies official logo">
+          <div class="visual-caption">Technology with purpose</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Terva principles">
+      <div class="wrap ticker-inner">
+        <span>Think with clarity <b>+</b></span>
+        <span>Engineer with care <b>+</b></span>
+        <span>Protect by design <b>+</b></span>
+        <span>Create lasting value</span>
+      </div>
     </div>
-  </section>
-  <div class="ticker"><div class="wrap ticker-inner"><span>Think deeply <b>+</b></span><span>Engineer responsibly <b>+</b></span><span>Build for people <b>+</b></span><span>Create lasting value</span></div></div>
-  <section id="company" class="wrap">
-    <div class="section-top reveal"><div><div class="section-index">01 / THE COMPANY</div><h2 class="section-title">Technology is not the destination. What it makes possible is.</h2></div><p class="section-intro">Terva Technologies is an AI-first technology company focused on building useful, secure and scalable technology for real-world needs.</p></div>
-    <div class="about-grid reveal">
-      <div class="about-statement">We believe the best technology makes difficult things <em>simpler, safer and more accessible.</em></div>
-      <div class="about-body"><p>Our work brings together artificial intelligence, software engineering, cybersecurity and cloud technologies. We look beyond individual tools to understand the problems, people and systems they need to serve.</p><p>We approach technology as a long-term responsibility: understand the need, engineer the right solution, protect the people who rely on it and keep improving through evidence and experience.</p><div class="manifesto">Build with intent. Protect by design. Improve continuously.</div></div>
-    </div>
-  </section>
-  <section id="approach" class="approach">
+
+    <section class="company" id="company">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="section-no">01 / What Terva is</div><h2 class="section-title">Technology is our medium. Meaningful progress is the measure.</h2></div>
+          <p class="section-intro">We are building a technology company around a simple belief: innovation matters when it makes life, work and decision-making better.</p>
+        </div>
+        <div class="company-grid reveal">
+          <div class="company-statement">We bring intelligence and engineering together to make complex things <span>clearer, safer and more useful.</span></div>
+          <div class="company-body">
+            <p>Terva works across artificial intelligence, software engineering, cybersecurity and cloud technologies. We look at the whole challenge—not just the technology—so that what gets built is grounded in real needs and practical outcomes.</p>
+            <p>Our role is to move from understanding to execution with care: ask better questions, explore responsibly, design around people, engineer for trust and keep improving as we learn.</p>
+            <div class="company-note">Technology should expand human capability—not add more complexity.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="method" id="approach">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="section-no">02 / How we work</div><h2 class="section-title">A disciplined way to turn difficult problems into useful technology.</h2></div>
+          <p class="section-intro">We do not begin with a tool or a trend. We begin by understanding the problem, then choose the right methods to address it.</p>
+        </div>
+        <div class="method-list reveal">
+          <article class="method-row"><div class="method-index">01</div><h3>Understand</h3><p>Listen to the people involved, define the real need and make the constraints visible before deciding what to build.</p><div class="method-arrow">↗</div></article>
+          <article class="method-row"><div class="method-index">02</div><h3>Investigate</h3><p>Research the problem, evaluate available approaches and use evidence to distinguish promising ideas from unnecessary complexity.</p><div class="method-arrow">↗</div></article>
+          <article class="method-row"><div class="method-index">03</div><h3>Design</h3><p>Shape a clear solution with usability, privacy, security and long-term maintainability considered from the beginning.</p><div class="method-arrow">↗</div></article>
+          <article class="method-row"><div class="method-index">04</div><h3>Engineer</h3><p>Develop with sound architecture, careful implementation, documentation and quality practices that support dependable operation.</p><div class="method-arrow">↗</div></article>
+          <article class="method-row"><div class="method-index">05</div><h3>Validate</h3><p>Test assumptions, examine outcomes and learn from real feedback before treating a solution as ready.</p><div class="method-arrow">↗</div></article>
+          <article class="method-row"><div class="method-index">06</div><h3>Improve</h3><p>Keep learning, strengthening and refining the work as needs evolve and new evidence becomes available.</p><div class="method-arrow">↗</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="capabilities" id="capabilities">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="section-no">03 / What informs our work</div><h2 class="section-title">Connected disciplines. One standard of engineering.</h2></div>
+          <p class="section-intro">Our areas of focus work together. Each discipline contributes to building technology that is practical, secure and ready for real use.</p>
+        </div>
+        <div class="cap-grid reveal">
+          <article class="capability"><div class="cap-number">01 / INTELLIGENCE</div><h3>Applied artificial intelligence</h3><p>Use AI thoughtfully to support better understanding, more capable systems and meaningful new ways to solve problems.</p><div class="cap-line"></div></article>
+          <article class="capability"><div class="cap-number">02 / ENGINEERING</div><h3>Software & systems</h3><p>Design and develop reliable digital systems with clear architecture, thoughtful interfaces and disciplined execution.</p><div class="cap-line"></div></article>
+          <article class="capability"><div class="cap-number">03 / TRUST</div><h3>Cybersecurity & privacy</h3><p>Make protection, privacy and resilience part of the design process—not an afterthought added at the end.</p><div class="cap-line"></div></article>
+          <article class="capability"><div class="cap-number">04 / INFRASTRUCTURE</div><h3>Cloud & platforms</h3><p>Build on dependable foundations that support flexibility, availability and responsible growth.</p><div class="cap-line"></div></article>
+          <article class="capability"><div class="cap-number">05 / EXPERIENCE</div><h3>Digital experiences</h3><p>Make complex technology easier to understand and use through considered product and experience design.</p><div class="cap-line"></div></article>
+          <article class="capability"><div class="cap-number">06 / OPERATIONS</div><h3>Automation & integration</h3><p>Connect systems and reduce repetitive work so people can focus on judgement, creativity and higher-value tasks.</p><div class="cap-line"></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="principles" id="principles">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="section-no">04 / Our principles</div><h2 class="section-title">The standards behind the work.</h2></div>
+          <p class="section-intro">These principles guide our decisions, our engineering and the relationships we build—with customers, collaborators and the wider community.</p>
+        </div>
+        <div class="principle-grid reveal">
+          <article class="principle"><div class="principle-mark">01</div><h3>People first</h3><p>Start with the people a technology serves. Respect their time, context, needs and choices.</p></article>
+          <article class="principle"><div class="principle-mark">02</div><h3>Security by design</h3><p>Take privacy, safety and resilience seriously throughout the life of every system.</p></article>
+          <article class="principle"><div class="principle-mark">03</div><h3>Engineering excellence</h3><p>Prefer clarity, reliability and maintainability over shortcuts and unnecessary complexity.</p></article>
+          <article class="principle"><div class="principle-mark">04</div><h3>Integrity & ownership</h3><p>Be honest about what works, take responsibility for decisions and learn from outcomes.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="mission" id="mission">
+      <div class="wrap mission-grid">
+        <div class="reveal"><div class="section-no">05 / Purpose & direction</div><h2 class="mission-title">A clear purpose. A long view.</h2></div>
+        <div class="mission-content reveal">
+          <article class="mission-block"><h3>Our mission</h3><p>To design secure, scalable and human-centred technology that solves meaningful problems through engineering excellence, continuous learning and responsible innovation.</p></article>
+          <article class="mission-block"><h3>Our commitment</h3><p>Every decision should strengthen trust, improve the experience of the people we serve and create value that lasts beyond the launch.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="vision" id="vision">
+      <div class="wrap vision-inner reveal">
+        <div class="section-no">06 / The Terva vision</div>
+        <h2>Build a technology company the world can trust.</h2>
+        <p>Our ambition is to build one of the world's most trusted technology companies—earning that trust through the usefulness of our work, the quality of our engineering and the responsibility with which we innovate.</p>
+        <p>We think long term. We learn continuously. We believe enduring companies are built through consistent execution, strong values and meaningful contributions over time.</p>
+        <div class="vision-signoff"><span>Think globally</span><span>Build responsibly</span><span>Keep improving</span></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="contact-panel reveal">
+          <div><div class="section-no">07 / Start a conversation</div><h2>Good work begins with a meaningful conversation.</h2><p>For business enquiries, collaborations and conversations about responsible technology, connect with Terva Technologies.</p></div>
+          <a class="button" href="mailto:hello@terva.tech?subject=Hello%20Terva%20Technologies">Contact Terva <span class="arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
     <div class="wrap">
-      <div class="section-top reveal"><div><div class="section-index">02 / HOW WE WORK</div><h2 class="section-title">A thoughtful process. Engineering that earns trust.</h2></div><p class="section-intro">Our approach connects problem discovery to responsible delivery. The work begins with understanding—not with choosing a technology.</p></div>
-      <div class="approach-list reveal">
-        <div class="approach-row"><div class="approach-num">01</div><h3>Understand the problem</h3><p>We start with the people, context and constraints behind a challenge. Clear understanding shapes better decisions.</p><div class="approach-arrow">↗</div></div>
-        <div class="approach-row"><div class="approach-num">02</div><h3>Explore with intelligence</h3><p>We evaluate ideas, research possibilities and use AI where it creates practical value—not simply because it is available.</p><div class="approach-arrow">↗</div></div>
-        <div class="approach-row"><div class="approach-num">03</div><h3>Engineer with care</h3><p>We design for usability, security, reliability and maintainability from the earliest stages of development.</p><div class="approach-arrow">↗</div></div>
-        <div class="approach-row"><div class="approach-num">04</div><h3>Validate in the real world</h3><p>We test assumptions, learn from feedback and measure what matters before treating a solution as ready.</p><div class="approach-arrow">↗</div></div>
-        <div class="approach-row"><div class="approach-num">05</div><h3>Improve for the long term</h3><p>We believe responsible technology evolves. Documentation, support and continuous improvement are part of the work.</p><div class="approach-arrow">↗</div></div>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top">
+            <img src="/assets/terva-symbol.svg" alt="">
+            <span class="brand-lockup"><span class="brand-name">TERVA</span><span class="brand-descriptor">TECHNOLOGIES</span></span>
+          </a>
+          <p>Technology with purpose. Building intelligent, secure and useful technology through responsible innovation and engineering.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col"><h4>Company</h4><a href="#company">What Terva is</a><a href="#approach">How we work</a><a href="#principles">Our principles</a><a href="#vision">Our vision</a></div>
+          <div class="footer-col"><h4>Connect</h4><a href="#contact">Contact</a><a href="mailto:hello@terva.tech">Email Terva</a><a href="#top">Back to top ↑</a></div>
+        </div>
       </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Terva Technologies. All rights reserved.</span><span>Tiruchirappalli · Tamil Nadu · India</span></div>
     </div>
-  </section>
-  <section id="capabilities" class="capabilities">
-    <div class="wrap">
-      <div class="section-top reveal"><div><div class="section-index">03 / AREAS OF EXPERTISE</div><h2 class="section-title">Different disciplines. One engineering mindset.</h2></div><p class="section-intro">Our capabilities are connected by a common commitment to useful outcomes, thoughtful execution and responsible technology.</p></div>
-      <div class="cap-grid reveal">
-        <article class="cap"><div class="num">01 / INTELLIGENCE</div><h3>Artificial Intelligence</h3><p>Applying machine intelligence to make systems more useful, adaptive and effective in real contexts.</p><div class="accent"></div></article>
-        <article class="cap"><div class="num">02 / TRUST</div><h3>Cybersecurity</h3><p>Considering privacy, protection and resilience as essential parts of every digital experience.</p><div class="accent"></div></article>
-        <article class="cap"><div class="num">03 / CRAFT</div><h3>Software Engineering</h3><p>Creating dependable digital systems through clear architecture, disciplined development and continuous testing.</p><div class="accent"></div></article>
-        <article class="cap"><div class="num">04 / FOUNDATION</div><h3>Cloud Technologies</h3><p>Using modern infrastructure thoughtfully to support availability, flexibility and responsible scale.</p><div class="accent"></div></article>
-        <article class="cap"><div class="num">05 / EXPERIENCE</div><h3>Digital Platforms</h3><p>Designing connected experiences that help people and organisations work, learn and collaborate.</p><div class="accent"></div></article>
-        <article class="cap"><div class="num">06 / EFFICIENCY</div><h3>Automation & Systems</h3><p>Reducing repetitive complexity and helping teams focus on work that requires human judgement.</p><div class="accent"></div></article>
-      </div>
-    </div>
-  </section>
-  <section id="principles" class="principles">
-    <div class="wrap">
-      <div class="section-top reveal"><div><div class="section-index">04 / OUR PHILOSOPHY</div><h2 class="section-title">Principles that shape every decision.</h2></div><p class="section-intro">Trust is built through consistent choices. These principles guide how we think, work and take responsibility.</p></div>
-      <div class="principle-grid reveal">
-        <article class="principle"><div class="principle-mark">01</div><h3>People first</h3><p>Start with the needs of the people who will use, depend on or be affected by the technology.</p></article>
-        <article class="principle"><div class="principle-mark">02</div><h3>Security by design</h3><p>Respect privacy, reduce risk and consider resilience throughout the technology lifecycle.</p></article>
-        <article class="principle"><div class="principle-mark">03</div><h3>Engineering excellence</h3><p>Value clarity, quality, reliability and maintainable solutions over unnecessary complexity.</p></article>
-        <article class="principle"><div class="principle-mark">04</div><h3>Long-term thinking</h3><p>Make considered decisions that create sustainable value rather than short-lived attention.</p></article>
-      </div>
-    </div>
-  </section>
-  <section id="vision" class="vision">
-    <div class="wrap vision-inner reveal">
-      <div class="section-index">05 / THE VISION</div>
-      <h2>Build what matters. Make it matter for longer.</h2>
-      <p>Our ambition is to grow into one of the world's most trusted technology companies—recognised not simply for what we create, but for the problems we solve, the people we empower and the responsibility with which we build.</p>
-      <p>We are on a journey of continuous learning, disciplined execution and meaningful innovation. The future is built through the quality of the work we do today.</p>
-      <div class="vision-line"><span>Think globally</span><span>Act responsibly</span><span>Keep building</span></div>
-    </div>
-  </section>
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <div class="contact-panel reveal">
-        <div><div class="section-index">06 / START A CONVERSATION</div><h2>Have a meaningful challenge to solve?</h2><p>We welcome thoughtful conversations about technology, collaboration and opportunities to create lasting value.</p></div>
-        <a class="btn" href="mailto:hello@terva.tech?subject=Enquiry%20for%20Terva%20Technologies">Contact Terva <span>↗</span></a>
-      </div>
-    </div>
-  </section>
-</main>
-<footer>
-  <div class="wrap">
-    <div class="footer-main">
-      <div class="footer-brand">
-        <a class="brand" href="#home">
-          <svg viewBox="0 0 100 100" role="img" aria-label="Terva symbol"><path fill="#1247e8" d="M7 33 24 9Q28 4 38 4h55L68 28q-5 5-14 5H7Z"/><path fill="#f26a3d" d="M62 33 82 9q4-5 12-5h6L80 28q-5 5-13 5h-5Z"/><path fill="#fff" d="M45 37 64 37v31q0 9-8 14L17 99V62q0-10 8-16Z"/></svg>
-          <span><span class="brand-name">TERVA</span><span class="brand-sub">TECHNOLOGIES</span></span>
-        </a>
-        <p>Technology with purpose. Building intelligent, secure and useful technology through responsible innovation and engineering.</p>
-      </div>
-      <div class="footer-cols">
-        <div class="footer-col"><h4>Company</h4><a href="#company">About Terva</a><a href="#approach">How We Work</a><a href="#principles">Our Philosophy</a><a href="#vision">Our Vision</a></div>
-        <div class="footer-col"><h4>Explore</h4><a href="#capabilities">Capabilities</a><a href="#contact">Contact</a><a href="mailto:hello@terva.tech">Email</a></div>
-      </div>
-    </div>
-    <div class="footer-bottom"><span>© <span id="year"></span> Terva Technologies. All rights reserved.</span><span>Built with purpose. · Tiruchirappalli, India</span></div>
-  </div>
-</footer>
-<script>
-  const toggle=document.getElementById('menuToggle');
-  const links=document.getElementById('navLinks');
-  toggle.addEventListener('click',()=>{const open=links.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');toggle.textContent=open?'✕':'☰'});
-  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'}));
-  document.getElementById('year').textContent=new Date().getFullYear();
-  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-</script>
+  </footer>
+
+  <script>
+    const header = document.getElementById("siteHeader");
+    const progress = document.getElementById("scrollProgress");
+    const toggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    const navItems = [...navLinks.querySelectorAll("a")];
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function updateScrollUI() {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = scrollable > 0 ? window.scrollY / scrollable : 0;
+      progress.style.width = (ratio * 100) + "%";
+      header.classList.toggle("scrolled", window.scrollY > 12);
+    }
+    window.addEventListener("scroll", updateScrollUI, { passive: true });
+    updateScrollUI();
+
+    toggle.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      document.body.classList.toggle("menu-open", open);
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+      toggle.textContent = open ? "×" : "☰";
+    });
+    navItems.forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      document.body.classList.remove("menu-open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Open navigation");
+      toggle.textContent = "☰";
+    }));
+
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in-view");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+    document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+
+    const sections = ["company","approach","capabilities","principles","vision"]
+      .map(id => document.getElementById(id)).filter(Boolean);
+    const sectionObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          navItems.forEach(link => link.classList.toggle("active", link.getAttribute("href") === "#" + id));
+        }
+      });
+    }, { rootMargin: "-35% 0px -55% 0px" });
+    sections.forEach(section => sectionObserver.observe(section));
+  </script>
 </body>
 </html>
