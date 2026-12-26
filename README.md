@@ -1,29 +1,65 @@
 # Terva Technologies — Corporate Website
 
-A responsive, single-page corporate website for Terva Technologies.
+A responsive, editorial-style corporate website for Terva Technologies.
 
-## Local preview
+## Preview locally
 
-Open `index.html` in a browser, or serve the repository with any static web server.
+Open `index.html` in a browser, or serve the repository root with any static web server.
 
-## Deployment
+## Deploy
 
-The repository is configured as a static site. It can be imported into Vercel with the project root set to the repository root and no build command required. The published output is the root `index.html`.
+This is a static HTML/CSS/JavaScript site. Import the repository into Vercel with:
+- Root directory: repository root
+- Framework preset: Other
+- Build command: none
+- Output directory: `.`
 
-## Before production launch
+The site entry point is `index.html`.
 
-- Confirm the public contact email and replace the provisional `hello@terva.tech` mailto links in `index.html`.
-- Confirm the preferred public website domain.
-- Replace the inline SVG brand-mark approximation with the approved final vector logo if an editable SVG master becomes available.
-- Review company copy, registered business details and legal/privacy pages before publishing.
-- Add a real contact form only after selecting and configuring a secure form endpoint.
+## Brand assets
 
-## Design system
+- `assets/terva-logo.svg` — complete official Terva logo, vector-traced from the supplied master artwork.
+- `assets/terva-symbol.svg` — standalone brand emblem used in the navigation and favicon.
 
-- Cobalt: `#1247E8`
-- Orange: `#F26A3D`
-- Deep navy: `#101828`
-- Purple accent: `#7028D8`
-- Background: `#FAFAF8`
+The SVG assets preserve the supplied mark's original cobalt, orange and navy colours.
 
-The site is intentionally focused on the company, its working philosophy, capabilities and long-term vision. It does not present planned product concepts as live products.
+## Website content
+
+The homepage is intentionally company-first. It explains:
+- What Terva Technologies is
+- Its AI-first technology positioning
+- How the company approaches a problem from discovery through improvement
+- Its broad technology disciplines
+- Its engineering and responsibility principles
+- Its mission, commitment and long-term vision
+
+It does not list or imply that planned product concepts are currently available.
+
+## Interactions and accessibility
+
+- Responsive desktop, tablet and mobile layouts
+- Sticky navigation and reading-progress indicator
+- Mobile navigation menu
+- Scroll-triggered reveal transitions
+- Active section navigation states
+- Reduced-motion support
+- Keyboard focus states and semantic section structure
+
+## Brand colours
+
+The logo artwork is the source of truth for the primary colours:
+- Cobalt: `#0030E8`
+- Orange: `#F86000`
+- Deep navy: `#001028`
+
+Purple is reserved as an optional supporting accent and is not used as a primary logo colour.
+
+## Production checklist
+
+- Confirm that `hello@terva.tech` is the correct public contact address before launch; replace it in `index.html` if needed.
+- Connect the final production domain.
+- Add verified privacy and legal pages before collecting personal information.
+- Review company copy and business details before public launch.
+- Test the live deployment on current desktop and mobile browsers.
+
+No unverified customer logos, performance metrics, certifications, global-office claims or product availability claims are included.
